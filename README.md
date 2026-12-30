@@ -39,13 +39,11 @@
 
 En remerciement, votre nom apparaîtra (de façon anonymisée) dans la section « ☕ Merci aux donateurs » ci-dessus.
 
----
 
-<img src="docs/images/carte-m6.png" alt="Carte Suivi Chaîne Free sur M6" width="460">
 
 ---
 
-> [!WARNING]
+> [!ATTENTION]
 > Version **bêta** : validée sur Player Freebox Révolution. Bêta-testeurs recherchés sur Devialet / Delta, Pop et Mini 4K.
 > Projet indépendant, non affilié à Free.
 
