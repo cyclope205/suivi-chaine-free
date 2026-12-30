@@ -43,7 +43,9 @@ En remerciement, votre nom apparaîtra (de façon anonymisée) dans la section �
 
 ---
 
-> [!ATTENTION]
+> [!CAUTION]
+> **⚠️ ATTENTION**
+>
 > Version **bêta** : validée sur Player Freebox Révolution. Bêta-testeurs recherchés sur Devialet / Delta, Pop et Mini 4K.
 > Projet indépendant, non affilié à Free.
 
