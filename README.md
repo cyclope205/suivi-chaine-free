@@ -98,7 +98,7 @@ L'intégration lit la chaîne via l'API locale du Freebox Server. Elle ne modifi
 
 - Home Assistant à jour.
 - Freebox Server et Player sur le **même réseau local** que Home Assistant.
-- Être **devant le Freebox Server** pendant l'appairage, pour valider sur l'écran ou la façade.
+- ![Être devant le Freebox Server pendant l'appairage, pour valider sur l'écran ou la façade.](docs/badges/appairage-fr.svg)
 - Dans Freebox OS, « Permettre les nouvelles demandes d'associations » coché (Paramètres de la Freebox → Gestion des accès → Paramètres).
 
 ---
