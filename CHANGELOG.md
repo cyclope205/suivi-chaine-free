@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.10 (bêta)
+
+- Carte : le logo de la chaîne n'est plus enfermé dans un carré, il s'adapte aux logos allongés et s'affiche un peu plus grand.
+
 ## 0.6.9 (bêta)
 
 Première version publiée.

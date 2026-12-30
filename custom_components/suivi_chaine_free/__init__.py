@@ -15,7 +15,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         await hass.http.async_register_static_paths(
             [StaticPathConfig("/suivi_chaine_free", str(path), False)]
         )
-        add_extra_js_url(hass, "/suivi_chaine_free/suivi-chaine-free-card.js?v=0.6.9")
+        add_extra_js_url(hass, "/suivi_chaine_free/suivi-chaine-free-card.js?v=0.6.10")
         hass.data[DOMAIN]["card_registered"] = True
     await hass.config_entries.async_forward_entry_setups(entry, ["sensor"])
     return True
