@@ -1,24 +1,92 @@
-<div align="center">
-
-<img src="logo.png" alt="Suivi Chaîne Free" width="140">
-
 # Suivi Chaîne Free
 
-**La chaîne en cours de ton Player Freebox, en temps réel dans Home Assistant**
-Logo, programme et jaquette, dans une carte en forme d'écran TV.
-
-[![Version](https://img.shields.io/badge/version-0.6.9%20b%C3%AAta-blue)](https://github.com/cyclope205/suivi-chaine-free/releases)
-[![HACS](https://img.shields.io/badge/HACS-d%C3%A9p%C3%B4t%20personnalis%C3%A9-41BDF5)](https://hacs.xyz/)
-[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-int%C3%A9gration-41BDF5)](https://www.home-assistant.io/)
-[![Stars](https://img.shields.io/github/stars/cyclope205/suivi-chaine-free?style=social)](https://github.com/cyclope205/suivi-chaine-free/stargazers)
+[![HACS: Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
+[![Release](https://img.shields.io/github/v/release/cyclope205/suivi-chaine-free)](https://github.com/cyclope205/suivi-chaine-free/releases)
+[![Build](https://github.com/cyclope205/suivi-chaine-free/actions/workflows/validate.yml/badge.svg)](https://github.com/cyclope205/suivi-chaine-free/actions/workflows/validate.yml)
+[![Tests](https://github.com/cyclope205/suivi-chaine-free/actions/workflows/tests.yml/badge.svg)](https://github.com/cyclope205/suivi-chaine-free/actions/workflows/tests.yml)
 [![Issues](https://img.shields.io/github/issues/cyclope205/suivi-chaine-free)](https://github.com/cyclope205/suivi-chaine-free/issues)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/cyclope205/suivi-chaine-free/blob/main/LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/cyclope205/suivi-chaine-free/total)](https://github.com/cyclope205/suivi-chaine-free/releases)
+[![Downloads latest](https://img.shields.io/github/downloads/cyclope205/suivi-chaine-free/latest/total)](https://github.com/cyclope205/suivi-chaine-free/releases/latest)
+[![Stars](https://img.shields.io/github/stars/cyclope205/suivi-chaine-free)](https://github.com/cyclope205/suivi-chaine-free/stargazers)
+[![Forks](https://img.shields.io/github/forks/cyclope205/suivi-chaine-free)](https://github.com/cyclope205/suivi-chaine-free/network/members)
 
-[![PayPal](https://img.shields.io/badge/PayPal-soutenir-00457C?logo=paypal&logoColor=white)](https://paypal.me/cyclope205)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-soutenir-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/cyclope205)
+---
+
+### ❤️ Sponsors GitHub
+
+<!--START_SECTION:github-sponsors-->
+<!-- Aucun sponsor GitHub public actif pour le moment -->
+<!--END_SECTION:github-sponsors-->
+
+---
+### ☕ Merci aux donateurs
+
+<!--START_SECTION:paypal-->
+
+<!--END_SECTION:paypal-->
+
+<!--START_SECTION:buy-me-a-coffee-->
+<!-- Les nouveaux dons seront ajoutés ici automatiquement -->
+<!--END_SECTION:buy-me-a-coffee-->
+
+---
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-cyclope205-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://bmc-eight-red.vercel.app/api/donate?repo=suivi-chaine-free) [![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://bmc-eight-red.vercel.app/api/paypal?repo=suivi-chaine-free&amount=5)
+<img src="https://raw.githubusercontent.com/cyclope205/suivi-chaine-free/main/custom_components/suivi_chaine_free/brand/icon.png" alt="Suivi Chaîne Free" width="32">
+
+### ☕ Offrez-moi un café pour m'aider à rester éveillé et coder vos intégrations préférées !
+
+En remerciement, votre nom apparaîtra (de façon anonymisée) dans la section « ☕ Merci aux donateurs » ci-dessus.
+
+---
+
+*[Français ci-dessous](#français)*
 
 <img src="docs/images/carte-m6.png" alt="Carte Suivi Chaîne Free sur M6" width="460">
 
-</div>
+---
+
+## English
+
+Shows the channel currently playing on your Freebox Player in Home Assistant, with its logo, the programme title and artwork, in a TV-shaped card.
+
+> [!WARNING]
+> **Beta**: validated on the Freebox Player Révolution only. Devialet / Delta, Pop and Mini 4K are untested, testers welcome. Independent project, not affiliated with Free.
+
+### Features
+
+- `sensor.suivi_chaine_free`: current channel, refreshed every 3 seconds (`channel`, `app`, `logo`, `programme`, `jaquette` attributes).
+- Built-in TV guide: [Programme TNT FR](https://github.com/cyclope205/programme-tnt-fr) is not required.
+- `custom:suivi-chaine-free-card`, shipped with the integration, with screen width and logo size settings.
+- One sensor per detected Player.
+
+### Installation
+
+1. HACS → ⋮ → **Custom repositories** → add `https://github.com/cyclope205/suivi-chaine-free`, category **Integration**.
+2. Download **Suivi Chaîne Free**, then restart Home Assistant.
+3. **Settings → Devices & services → Add integration → Suivi Chaine Free**, and confirm on the front of the Freebox Server.
+4. In Freebox OS → Access management → Applications, enable **Freebox Player control** for the application.
+5. Reload the integration, then add the card:
+
+```yaml
+type: custom:suivi-chaine-free-card
+entity: sensor.suivi_chaine_free
+```
+
+Screenshots of each step are in the French section below.
+
+### Support
+
+Please use [GitHub issues](https://github.com/cyclope205/suivi-chaine-free/issues) only, with your Player model, Freebox Server, Home Assistant version and logs. Never post passwords or tokens.
+
+### License
+
+See [LICENSE](LICENSE).
+
+---
+
+## Français
 
 > [!WARNING]
 > Version **bêta** : validée sur Player Freebox Révolution. Bêta-testeurs recherchés sur Devialet / Delta, Pop et Mini 4K.
@@ -261,4 +329,4 @@ Ne colle jamais ton mot de passe Freebox, un jeton Home Assistant ou ton adresse
 
 ## 📄 Licence
 
-Projet personnel, fourni tel quel, sans garantie. Freebox est une marque de Free ; ce projet n'est ni affilié ni approuvé par Free.
+Licence MIT, voir [LICENSE](LICENSE). Projet personnel, fourni tel quel, sans garantie. Freebox est une marque de Free ; ce projet n'est ni affilié ni approuvé par Free.

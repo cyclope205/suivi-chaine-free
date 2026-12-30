@@ -1,1 +1,21 @@
-{"config":{"step":{"user":{"title":"Suivi Chaine Free","description":"Cliquez sur Valider, puis appuyez sur la fleche droite sur la facade du Freebox Server."},"validate":{"title":"Validation Freebox","description":"Apres validation sur la facade, cliquez sur Valider. Activez ensuite le droit Controle du Freebox Player pour cette application dans Freebox OS."}},"error":{"cannot_connect":"Connexion a la Freebox impossible","not_granted":"Validation non recue, reessayez apres la fleche droite"},"abort":{"already_configured":"Deja configure"}}}
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Suivi Chaine Free",
+        "description": "Click Submit, then press the right arrow on the front of the Freebox Server."
+      },
+      "validate": {
+        "title": "Freebox confirmation",
+        "description": "After confirming on the front panel, click Submit. Then enable the Freebox Player control permission for this application in Freebox OS."
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to the Freebox",
+      "not_granted": "Confirmation not received, try again after pressing the right arrow"
+    },
+    "abort": {
+      "already_configured": "Already configured"
+    }
+  }
+}
