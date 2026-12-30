@@ -109,10 +109,12 @@ L'intégration lit la chaîne via l'API locale du Freebox Server. Elle ne modifi
 
 **Via HACS (dépôt personnalisé)**
 
-1. HACS → ⋮ → **Dépôts personnalisés**.
-2. Ajoute `https://github.com/cyclope205/suivi-chaine-free`, catégorie **Intégration**.
-3. Cherche **Suivi Chaîne Free**, clique sur **Télécharger**.
-4. Redémarre Home Assistant.
+1. Ouvre Suivi Chaîne Free dans HACS et installe-le :
+
+   [![Ouvrir dans HACS](https://raw.githubusercontent.com/cyclope205/suivi-chaine-free/main/docs/badges/badge-hacs-fr.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=suivi-chaine-free&category=integration)
+   [![Ouvrir dans Marketplace](https://raw.githubusercontent.com/cyclope205/suivi-chaine-free/main/docs/badges/badge-marketplace-fr.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=cyclope205&repository=suivi-chaine-free&category=integration)
+
+2. **Redémarre** Home Assistant.
 
 **Ou en manuel**
 
