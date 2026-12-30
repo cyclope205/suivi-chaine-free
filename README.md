@@ -41,52 +41,9 @@ En remerciement, votre nom apparaîtra (de façon anonymisée) dans la section �
 
 ---
 
-*[Français ci-dessous](#français)*
-
 <img src="docs/images/carte-m6.png" alt="Carte Suivi Chaîne Free sur M6" width="460">
 
 ---
-
-## English
-
-Shows the channel currently playing on your Freebox Player in Home Assistant, with its logo, the programme title and artwork, in a TV-shaped card.
-
-> [!WARNING]
-> **Beta**: validated on the Freebox Player Révolution only. Devialet / Delta, Pop and Mini 4K are untested, testers welcome. Independent project, not affiliated with Free.
-
-### Features
-
-- `sensor.suivi_chaine_free`: current channel, refreshed every 3 seconds (`channel`, `app`, `logo`, `programme`, `jaquette` attributes).
-- Built-in TV guide: [Programme TNT FR](https://github.com/cyclope205/programme-tnt-fr) is not required.
-- `custom:suivi-chaine-free-card`, shipped with the integration, with screen width and logo size settings.
-- One sensor per detected Player.
-
-### Installation
-
-1. HACS → ⋮ → **Custom repositories** → add `https://github.com/cyclope205/suivi-chaine-free`, category **Integration**.
-2. Download **Suivi Chaîne Free**, then restart Home Assistant.
-3. **Settings → Devices & services → Add integration → Suivi Chaine Free**, and confirm on the front of the Freebox Server.
-4. In Freebox OS → Access management → Applications, enable **Freebox Player control** for the application.
-5. Reload the integration, then add the card:
-
-```yaml
-type: custom:suivi-chaine-free-card
-entity: sensor.suivi_chaine_free
-```
-
-Screenshots of each step are in the French section below.
-
-### Support
-
-Please use [GitHub issues](https://github.com/cyclope205/suivi-chaine-free/issues) only, with your Player model, Freebox Server, Home Assistant version and logs. Never post passwords or tokens.
-
-### License
-
-See [LICENSE](LICENSE).
-
----
-
-## Français
 
 > [!WARNING]
 > Version **bêta** : validée sur Player Freebox Révolution. Bêta-testeurs recherchés sur Devialet / Delta, Pop et Mini 4K.
