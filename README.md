@@ -136,9 +136,11 @@ config/
 
 ### Étape 2 — Ajouter l'intégration dans Home Assistant
 
-1. **Paramètres → Appareils et services → Ajouter une intégration**.
-2. Cherche **Suivi Chaine Free** et clique dessus.
-3. L'assistant lance l'appairage avec la Freebox : passe à l'étape 3 sans attendre, la demande expire au bout de quelques dizaines de secondes.
+1. Ajoute l'intégration :
+
+   [![Ajouter l'intégration](https://raw.githubusercontent.com/cyclope205/suivi-chaine-free/main/docs/badges/badge-add-integration-fr.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=suivi_chaine_free)
+
+2. L'assistant lance l'appairage avec la Freebox : passe à l'étape 3 sans attendre, la demande expire au bout de quelques dizaines de secondes.
 
 ### Étape 3 — Valider l'appairage sur le Freebox Server
 
