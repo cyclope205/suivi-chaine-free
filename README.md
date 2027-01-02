@@ -81,7 +81,7 @@ Si tu possèdes un de ces Players, installe la bêta en suivant les étapes ci-d
 | Plusieurs Players | Découverte automatique, un capteur par Player détecté |
 | Hors TV | État propre « Hors TV » quand le Player est en veille ou sur une autre application |
 
-Programme TNT FR n'est **pas requis** : logo, programme et jaquette viennent du guide TV intégré. S'il est installé, ses données (dont les affiches TMDB) sont utilisées en priorité, sans conflit.
+Programme TNT FR n'est **pas requis** : logo, programme et jaquette viennent du guide TV intégré. S'il est installé, son programme et sa jaquette (dont les affiches TMDB) sont utilisés en priorité, sans conflit ; le logo vient d'abord du guide TV intégré.
 
 ## 📺 Compatibilité
 
